@@ -43,7 +43,7 @@ jobs:
       - name: Generate Docs
         run: ./scripts/build_docs.sh
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         id: deployment
         with:
           path: site/
